@@ -1,0 +1,204 @@
+---
+output: html_document
+---
+</div>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- html del navegador/////////////////////////////////////////////////////////////////////////////////-->
+<div class = "encabezado"style="text-align:center;">
+<h1>Cuestionario a Cuidadores de Tortugas: Experiencias y Cuidados</h1>
+</div>
+
+<!-- html del navegador/////////////////////////////////////////////////////////////////////////////////-->
+<div class = "mi-boton"style="margin-bottom: 20px;>
+  <label for="menu">Ir a sección:</label>
+  <select id="menu" onchange="navegar()">
+    <option value="">-- Lista de secciones --</option>
+    <option value="#introduccion">Introducción</option>
+    <option value="#poblacion">Población Meta</option>
+    <option value="#general">Objetivo General</option>
+    <option value="#cuestionario">Cuestionario</option>
+  </select>
+</div>
+
+<!-- stilo del boton del navegador y encabezado/////////////////////////////////////////////////////////////////////////////////-->
+<style>
+    .encabezado {
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("imagen5.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+      font-family: 'Comfortaa', sans-serif;
+      color: white;             
+      padding: 180px 20px;       
+      border: none;            
+      font-size: 20px;  
+    }
+    .mi-boton {
+      background-color: #05a89d;
+      font-family: 'Comfortaa', sans-serif;
+      color: white;             
+      padding: 10px 20px;       
+      border: none;            
+      border-radius: 5px;      
+      font-size: 20px; 
+      text-align:right;
+    }
+ 
+</style>
+
+<!-- Jvs del navegador/////////////////////////////////////////////////////////////////////////////////-->
+<script>
+function navegar() {
+  var menu = document.getElementById("menu");
+  var destino = menu.value;
+  if (!destino) return;
+
+  // Selecciona el contenedor que tenga ese id
+  var target = document.querySelector(destino);
+  if (!target) return;
+
+  // Scroll suave
+  target.scrollIntoView({ behavior: 'smooth' });
+
+  // Quita el resaltado de todas las secciones y lo aplica a la seleccionada
+  document.querySelectorAll('.seccion').forEach(sec => sec.classList.remove('activo'));
+  target.classList.add('activo');
+
+  // Quita el resaltado después de 2 segundos
+  setTimeout(() => target.classList.remove('activo'), 2000);
+}
+</script>
+
+<!-- estilo del navegador/////////////////////////////////////////////////////////////////////////////////-->
+<style>
+/* Estilo del select */
+select {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #12633d;
+  background-color: #33b592;
+  font-size: 18px;
+  font-family: 'Comfortaa', sans-serif;
+
+}
+label { font-weight: 600; margin-right: 10px; }
+
+/* Estilo general de secciones */
+.seccion {
+  padding: 18px;
+  border-radius: 8px;
+  transition: background-color 0.8s ease, box-shadow 0.4s ease;
+  margin-bottom: 1rem;
+  font-family: 'Comfortaa', sans-serif;
+
+}
+
+/* Resaltado temporal (aplica a cualquier sección cuando se visita) */
+.seccion.activo {
+  background-color: #e0f7fa; /* color suave */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+</style>
+
+---
+
+<!-- Informacion que contiene la pagina/////////////////////////////////////////////////////////////////////////////////-->
+
+::: {.seccion #introduccion}
+## Introducción
+
+El objetivo principal de este cuestionario es recopilar información valiosa y detallada sobre las experiencias y prácticas de cuidado de personas que tienen o han tenido tortugas domésticas (acuáticas o terrestres).
+​Buscamos entender mejor aspectos clave como:
+​Las motivaciones para adquirir una tortuga.
+​Los tipos de cuidados (alimentación, hábitat, salud) proporcionados.
+​Los desafíos comunes y la satisfacción general con la tenencia de este tipo de mascotas.
+
+La información recopilada contribuirá a mejorar la comprensión sobre las necesidades reales de estos animales en un entorno doméstico. Sus respuestas ayudarán directamente a promover el bienestar de las tortugas mantenidas como mascotas.
+
+
+<h3>Instrucciones Generales para los Participantes</h3>
+
+​Sinceridad: Por favor, responda a todas las preguntas con la mayor sinceridad y precisión posible, basándose en su experiencia real.
+​Tiempo: Completar el cuestionario le tomará aproximadamente 5minutos.
+​Experiencia: Responda incluso si su tortuga ya no está con usted. Su experiencia pasada sigue siendo valiosa.
+​Omisión: Si una pregunta no aplica a su situación, por favor, seleccióne la opción de "No aplica" o déjela en blanco, según se indique.
+​Aclaración: Si hay alguna duda, por favor, siga las indicaciones específicas dadas para cada sección.
+
+
+<h3>Confidencialidad y Uso de los Datos</h3>
+
+​Su participación es completamente voluntaria. Queremos asegurarle lo siguiente:
+​Confidencialidad: La información que proporcione será tratada con la más estricta confidencialidad.
+​Uso: Los datos recopilados serán utilizados únicamente con fines de investigación académicay análisis estadístico.
+
+:::
+
+---
+
+::: {.seccion #poblacion}
+## Población Meta
+
+<h3>Características Demográficas</h3>
+
+​La población meta para este cuestionario está compuesta por individuos que actualmente cuidan o han cuidado una tortuga doméstica (ya sea terrestre o acuática) en algún momento de su vida.
+​Si bien la experiencia es el factor principal, se buscará incluir la mayor diversidad posible en las siguientes características, sin que sean criterios restrictivos:
+​Edad: Individuos mayores de 18 años (por motivos de consentimiento).
+​Ubicación Geográfica:Costa Rica.
+​Nivel Socioeconómico y Educativo: Sin restricciones, buscando una representación variada.
+
+<h3>Criterios de Inclusión</h3>
+​Para que la respuesta de un participante sea considerada válida e incluida en el estudio, debe cumplir obligatoriamente con los siguientes requisitos:
+​Experiencia: Ser o haber sido el cuidador principal de una o más tortugas domésticas.
+​Edad Legal: Ser mayor de 18 años al momento de responder al cuestionario.
+​Comprensión: Entender y poder seguir las instrucciones del cuestionario en el idioma de Español.
+​Consentimiento: Aceptar los términos de participación y confidencialidad descritos en la Introducción.
+
+<h3>Criterios de Exclusión</h3>
+​Si las repuetas incluyen lo siguente no seran contadas:
+​Sin Experiencia: Personas que nunca han tenido una tortuga como mascota o solo han tenido contacto superficial con ellas.
+​Datos Inválidos: Cuestionarios con respuestas incompletas o que muestren un patrón de respuestas inconsistentes o aleatorias.
+​Edad: Participantes menores de 18 años.
+​Tortugas Silvestres: Experiencia limitada a tortugas encontradas o mantenidas temporalmente en cautiverio temporal fuera de un contexto formal como mascota.
+
+<h3>Tamaño Estimado de la Muestra</h3>
+La meta es alcanzar un tamaño muestral mínimo de 100 respuestas válidas.
+
+
+:::
+
+---
+
+::: {.seccion #general}
+## Objetivo General
+Analizar y documentar las prácticas de cuidado, experiencias y conocimientos de los individuos que tienen o han tenido tortugas domésticas, con el fin de generar datos robustos que promuevan el bienestar y la tenencia responsable de estos reptiles.
+
+:::
+
+---
+
+::: {.seccion #cuestionario}
+## Cuestionario
+
+<button type="button" onclick="location.href='https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=JWWIElhdgUiX6YAgrDvPZJf2VvVQoXpJoMqB4uF3ULRUOE9RMVZIUzdaM04zT09VSFA3SFpLWkFGMC4u'" class="cuestionario" style="display: flex; justify-content: center; align-items: center ">Haz Clic Aquí Para Acceder al cuestionario</button>
+<style>
+    .cuestionario{
+      background-color: #33b592; 
+      color: white;           
+      padding: 10px 20px;     
+      border: none;            
+      border-radius: 5px;      
+      cursor: pointer;          
+      font-size: 16px;
+    }
+    
+</style> 
+
+
+
+
+
+
+:::
+
